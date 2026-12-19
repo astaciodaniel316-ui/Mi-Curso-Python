@@ -15,4 +15,4 @@ Laboratorio para curso Python
 haz clic en cualquier archivo. ipynb para verlo en GitHub.
 
 ## Autor(a)
-[ Tu nombre] - [Enlace a tu Linkedink] 
+[Juan Daniel Astacio Rivera ] - [(https://www.linkedin.com/in/juan-daniel-astacio-rivera-a26918116/)] 
